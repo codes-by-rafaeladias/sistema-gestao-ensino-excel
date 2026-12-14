@@ -3,7 +3,7 @@
 ## Abas e Guias
 
 Uma pasta de trabalho pode conter uma ou mais planilhas. Cada planilha corresponde a uma aba do editor.
-Este projeto terá 11 planilhas, assim criamos 11 planilhas.
+Este projeto terá 11 planilhas, assim criamos 11 planilhas. Elas receberão os seguintes títulos: MENU, DASHBOARD, ALUNOS, DISCIPLINAS, PROFESSORES, AVALIAÇÕES, NOTAS, BOLETIM, RELATÓRIOS, DADOS_IMPORTADOS e CONFIGURAÇÕES.
 
 ![Criação das 11 planilhas](../imagens/apostila/capitulo_02_img_1.png)
 
