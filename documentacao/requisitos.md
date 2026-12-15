@@ -12,22 +12,18 @@ A solução será desenvolver um sistema no Excel para centralizar essas informa
 
 ## 1.2 Funcionalidades
 
-1 - Cadastro de alunos (Formulários e tabelas)
-2 - Cadastro de avaliações (Formulários e validação)
-3 - Cadastro de notas (Formulários)
-4 - Cálculo das médias (Fórmulas)
-5 - Identificação de aprovação e reprovação (Funções lógicas)
-6 - Consulta de alunos (Funções de busca)
-7 - Emissão de boletins (Macros e VBA)
-8 - Dashboard acadêmico (Gráficos e Tabelas Dinâmicas)
-9 - Filtros de informações (Segmentação de Dados)
-10 - Indicadores acadêmicos (Funções de banco de dados)
-11 - Importação de informações (Power Query)
+1 - Cadastro de avaliações e notas (Formulários e validação)
+2 - Cálculo das médias (Fórmulas)
+3 - Identificação de aprovação e reprovação (Funções lógicas)
+4 - Emissão de boletins (Macros e VBA)
+5 - Dashboard acadêmico (Gráficos e Tabelas Dinâmicas)
+6 - Filtros de informações (Segmentação de Dados)
+7 - Indicadores acadêmicos (Funções de banco de dados)
+8 - Importação de informações (Power Query)
 
-## 1.3 Tabelas e Dados
+## 1.3 Dados
 
-- Alunos: ID_aluno, Nome, Turma
-- Disciplinas: ID_disciplina, Nome, ID_professor
-- Professores: ID_professor, Nome
-- Notas: ID_nota, Valor_Obtido, ID_avaliacao
-- Avaliação: ID, ID_disciplina, ID_aluno, Valor_Total, Data
+- Alunos: Nome, Turma
+- Disciplinas: Nome
+- Professores: Nome
+- Notas
