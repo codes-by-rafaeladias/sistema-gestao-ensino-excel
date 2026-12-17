@@ -27,3 +27,5 @@ A solução será desenvolver um sistema no Excel para centralizar essas informa
 - Disciplinas: Nome
 - Professores: Nome
 - Notas
+- Quantidade de presenças
+- Quantidade de faltas

@@ -1,51 +1,51 @@
-﻿ID;Aluno;Turma;Disciplina;Professor;Nota1;Nota 2;Nota 3;Nota4
-I001;Ana Clara;3º ano do Ensino Médio;Língua Portuguesa;Eliana;8,5;7;9;8
-I002;Ana Clara;3º ano do Ensino Médio;Redação;Márcia;9;8,5;7,5;9,5
-I003;Ana Clara;3º ano do Ensino Médio;História;Jorge;6;7,5;8;7
-I004;Ana Clara;3º ano do Ensino Médio;Geografia;Marcelo;7;8;6,5;8,5
-I005;Ana Clara;3º ano do Ensino Médio;Matemática;Talita;5;6;7;6,5
-I006;Carlos Eduardo;3º ano do Ensino Médio;Língua Portuguesa;Eliana;4;5,5;6;5
-I007;Carlos Eduardo;3º ano do Ensino Médio;Redação;Márcia;7,5;8;9;8,5
-I008;Carlos Eduardo;3º ano do Ensino Médio;História;Jorge;9;9,5;8,5;10
-I009;Carlos Eduardo;3º ano do Ensino Médio;Geografia;Marcelo;6,5;7;5,5;6
-I010;Carlos Eduardo;3º ano do Ensino Médio;Matemática;Talita;3;4,5;5;4
-I011;Débora;3º ano do Ensino Médio;Língua Portuguesa;Eliana;9,5;9;10;8,5
-I012;Débora;3º ano do Ensino Médio;Redação;Márcia;8;7,5;8,5;9
-I013;Débora;3º ano do Ensino Médio;História;Jorge;5;4;6;5,5
-I014;Débora;3º ano do Ensino Médio;Geografia;Marcelo;7,5;8,5;9;8
-I015;Débora;3º ano do Ensino Médio;Matemática;Talita;6;5;4,5;6,5
-I016;Gabriel;3º ano do Ensino Médio;Língua Portuguesa;Eliana;7;8;7,5;9
-I017;Gabriel;3º ano do Ensino Médio;Redação;Márcia;5,5;6;5;4,5
-I018;Gabriel;3º ano do Ensino Médio;História;Jorge;8,5;9;9,5;8
-I019;Gabriel;3º ano do Ensino Médio;Geografia;Marcelo;4;3,5;5;4,5
-I020;Gabriel;3º ano do Ensino Médio;Matemática;Talita;9;8;7,5;9,5
-I021;José;3º ano do Ensino Médio;Língua Portuguesa;Eliana;6;6,5;7;5,5
-I022;José;3º ano do Ensino Médio;Redação;Márcia;3;4;2,5;5
-I023;José;3º ano do Ensino Médio;História;Jorge;7,5;8;6,5;7
-I024;José;3º ano do Ensino Médio;Geografia;Marcelo;9;8,5;9,5;10
-I025;José;3º ano do Ensino Médio;Matemática;Talita;5,5;6;4;5
-I026;Beatriz;3º ano do Ensino Médio;Língua Portuguesa;Eliana;8;9;8,5;9,5
-I027;Beatriz;3º ano do Ensino Médio;Redação;Márcia;10;9,5;9;10
-I028;Beatriz;3º ano do Ensino Médio;História;Jorge;6,5;5,5;7;6
-I029;Beatriz;3º ano do Ensino Médio;Geografia;Marcelo;4,5;5;3,5;4
-I030;Beatriz;3º ano do Ensino Médio;Matemática;Talita;7;8;8,5;7,5
-I031;Estela;3º ano do Ensino Médio;Língua Portuguesa;Eliana;5;4,5;6;5,5
-I032;Estela;3º ano do Ensino Médio;Redação;Márcia;7;7,5;8;6,5
-I033;Estela;3º ano do Ensino Médio;História;Jorge;9,5;10;9;9,5
-I034;Estela;3º ano do Ensino Médio;Geografia;Marcelo;6;7;6,5;8
-I035;Estela;3º ano do Ensino Médio;Matemática;Talita;2;3,5;4;3
-I036;Lucas;3º ano do Ensino Médio;Língua Portuguesa;Eliana;9;8,5;9,5;10
-I037;Lucas;3º ano do Ensino Médio;Redação;Márcia;6,5;7;5,5;6
-I038;Lucas;3º ano do Ensino Médio;História;Jorge;4;5;3;4,5
-I039;Lucas;3º ano do Ensino Médio;Geografia;Marcelo;8;8,5;7,5;9
-I040;Lucas;3º ano do Ensino Médio;Matemática;Talita;7,5;8;9;8,5
-I041;Isabel;3º ano do Ensino Médio;Língua Portuguesa;Eliana;3,5;4;5;4,5
-I042;Isabel;3º ano do Ensino Médio;Redação;Márcia;8,5;9;8;9,5
-I043;Isabel;3º ano do Ensino Médio;História;Jorge;7;6,5;8;7,5
-I044;Isabel;3º ano do Ensino Médio;Geografia;Marcelo;5;5,5;4;6
-I045;Isabel;3º ano do Ensino Médio;Matemática;Talita;9,5;9;10;8,5
-I046;Paulo;3º ano do Ensino Médio;Língua Portuguesa;Eliana;6,5;7;8;7,5
-I047;Paulo;3º ano do Ensino Médio;Redação;Márcia;4;3;5;4,5
-I048;Paulo;3º ano do Ensino Médio;História;Jorge;8;7,5;9;8,5
-I049;Paulo;3º ano do Ensino Médio;Geografia;Marcelo;10;9,5;9;10
-I050;Paulo;3º ano do Ensino Médio;Matemática;Talita;5,5;6;7;5
+﻿ID;Aluno;Turma;Disciplina;Professor;Nota1;Nota 2;Nota 3;Nota4;Quantidade de aulas;Quantidade de faltas
+I001;Ana Clara;3º ano do Ensino Médio;Língua Portuguesa;Eliana;8,5;7;9;8;72;4
+I002;Ana Clara;3º ano do Ensino Médio;Redação;Márcia;9;8,5;7,5;9,5;60;2
+I003;Ana Clara;3º ano do Ensino Médio;História;Jorge;6;7,5;8;7;60;7
+I004;Ana Clara;3º ano do Ensino Médio;Geografia;Marcelo;7;8;6,5;8,5;60;5
+I005;Ana Clara;3º ano do Ensino Médio;Matemática;Talita;5;6;7;6,5;72;12
+I006;Carlos Eduardo;3º ano do Ensino Médio;Língua Portuguesa;Eliana;4;5,5;6;5;72;15
+I007;Carlos Eduardo;3º ano do Ensino Médio;Redação;Márcia;7,5;8;9;8,5;60;3
+I008;Carlos Eduardo;3º ano do Ensino Médio;História;Jorge;9;9,5;8,5;10;60;1
+I009;Carlos Eduardo;3º ano do Ensino Médio;Geografia;Marcelo;6,5;7;5,5;6;60;9
+I010;Carlos Eduardo;3º ano do Ensino Médio;Matemática;Talita;3;4,5;5;4;72;18
+I011;Débora;3º ano do Ensino Médio;Língua Portuguesa;Eliana;9,5;9;10;8,5;72;2
+I012;Débora;3º ano do Ensino Médio;Redação;Márcia;8;7,5;8,5;9;60;6
+I013;Débora;3º ano do Ensino Médio;História;Jorge;5;4;6;5,5;60;11
+I014;Débora;3º ano do Ensino Médio;Geografia;Marcelo;7,5;8,5;9;8;60;4
+I015;Débora;3º ano do Ensino Médio;Matemática;Talita;6;5;4,5;6,5;72;14
+I016;Gabriel;3º ano do Ensino Médio;Língua Portuguesa;Eliana;7;8;7,5;9;72;5
+I017;Gabriel;3º ano do Ensino Médio;Redação;Márcia;5,5;6;5;4,5;60;13
+I018;Gabriel;3º ano do Ensino Médio;História;Jorge;8,5;9;9,5;8;60;2
+I019;Gabriel;3º ano do Ensino Médio;Geografia;Marcelo;4;3,5;5;4,5;60;16
+I020;Gabriel;3º ano do Ensino Médio;Matemática;Talita;9;8;7,5;9,5;72;0
+I021;José;3º ano do Ensino Médio;Língua Portuguesa;Eliana;6;6,5;7;5,5;72;9
+I022;José;3º ano do Ensino Médio;Redação;Márcia;3;4;2,5;5;60;19
+I023;José;3º ano do Ensino Médio;História;Jorge;7,5;8;6,5;7;60;6
+I024;José;3º ano do Ensino Médio;Geografia;Marcelo;9;8,5;9,5;10;60;3
+I025;José;3º ano do Ensino Médio;Matemática;Talita;5,5;6;4;5;72;15
+I026;Beatriz;3º ano do Ensino Médio;Língua Portuguesa;Eliana;8;9;8,5;9,5;72;2
+I027;Beatriz;3º ano do Ensino Médio;Redação;Márcia;10;9,5;9;10;60;0
+I028;Beatriz;3º ano do Ensino Médio;História;Jorge;6,5;5,5;7;6;60;10
+I029;Beatriz;3º ano do Ensino Médio;Geografia;Marcelo;4,5;5;3,5;4;60;17
+I030;Beatriz;3º ano do Ensino Médio;Matemática;Talita;7;8;8,5;7,5;72;5
+I031;Estela;3º ano do Ensino Médio;Língua Portuguesa;Eliana;5;4,5;6;5,5;72;12
+I032;Estela;3º ano do Ensino Médio;Redação;Márcia;7;7,5;8;6,5;60;6
+I033;Estela;3º ano do Ensino Médio;História;Jorge;9,5;10;9;9,5;60;1
+I034;Estela;3º ano do Ensino Médio;Geografia;Marcelo;6;7;6,5;8;60;8
+I035;Estela;3º ano do Ensino Médio;Matemática;Talita;2;3,5;4;3;72;20
+I036;Lucas;3º ano do Ensino Médio;Língua Portuguesa;Eliana;9;8,5;9,5;10;72;3
+I037;Lucas;3º ano do Ensino Médio;Redação;Márcia;6,5;7;5,5;6;60;11
+I038;Lucas;3º ano do Ensino Médio;História;Jorge;4;5;3;4,5;60;16
+I039;Lucas;3º ano do Ensino Médio;Geografia;Marcelo;8;8,5;7,5;9;60;5
+I040;Lucas;3º ano do Ensino Médio;Matemática;Talita;7,5;8;9;8,5;72;2
+I041;Isabel;3º ano do Ensino Médio;Língua Portuguesa;Eliana;3,5;4;5;4,5;72;18
+I042;Isabel;3º ano do Ensino Médio;Redação;Márcia;8,5;9;8;9,5;60;4
+I043;Isabel;3º ano do Ensino Médio;História;Jorge;7;6,5;8;7,5;60;7
+I044;Isabel;3º ano do Ensino Médio;Geografia;Marcelo;5;5,5;4;6;60;13
+I045;Isabel;3º ano do Ensino Médio;Matemática;Talita;9,5;9;10;8,5;72;1
+I046;Paulo;3º ano do Ensino Médio;Língua Portuguesa;Eliana;6,5;7;8;7,5;72;8
+I047;Paulo;3º ano do Ensino Médio;Redação;Márcia;4;3;5;4,5;60;15
+I048;Paulo;3º ano do Ensino Médio;História;Jorge;8;7,5;9;8,5;60;2
+I049;Paulo;3º ano do Ensino Médio;Geografia;Marcelo;10;9,5;9;10;60;0
+I050;Paulo;3º ano do Ensino Médio;Matemática;Talita;5,5;6;7;5;72;14
